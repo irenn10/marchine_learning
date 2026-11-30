@@ -2,7 +2,7 @@
 
 | Bab | Notebook | Colab |
 |---:|---|---|
-| 1 | [Konsep Dasar Machine Learning](Pertemuan_1/Pertemuan_1.ipynb) |
+| 1 | [Konsep Dasar Machine Learning](Pertemuan_1/Pertemuan_1.ipynb) | [Buka](https://colab.research.google.com/drive/1tAg4rvK2oGSNSa5SOjO_NeXVK0ejeW1f?usp=sharing) |
 | 2 | [Workflow, CRISP-DM, dan Bias-Variance](Pertemuan_2/Pertemuan_2.ipynb) |
 | 3 | [Data Preparation Lanjutan](Pertemuan_3/Pertemuan_3.ipynb) |
 | 4 | [Feature Engineering dan Pipeline](Pertemuan_4/Pertemuan_4.ipynb) |
